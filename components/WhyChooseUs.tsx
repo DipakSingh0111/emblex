@@ -51,16 +51,16 @@ export default function WhyChooseUs({
   features,
 }: WhyChooseUsProps) {
   return (
-    <section id="why-choose-us" className="py-10 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="why-choose-us" className="py-6 md:py-10 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         {/* Left Image */}
         <div className="lg:col-span-5 flex justify-center">
-          <div className="relative w-full max-w-[380px] aspect-square">
+          <div className="relative w-full max-w-[480px] aspect-square">
             <Image
               src={image}
               alt={imageAlt}
               fill
-              className="object-contain"
+              className="object-contain scale-110"
             />
           </div>
         </div>

@@ -26,7 +26,7 @@ export default function LatestBlogs({
   items,
 }: LatestBlogsProps) {
   return (
-    <section id="blogs" className="py-10 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="blogs" className="py-6 md:py-10 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-10">
@@ -75,11 +75,11 @@ export default function LatestBlogs({
                 <div>
                   <div className="w-8 h-[2px] bg-[#dca124] mb-3" />
                   <Link
-                    href={item.href}
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#083b26] hover:text-[#dca124] transition-colors"
+                    href={`/blogs/${item.title.toLowerCase().trim().replace(/[^a-z0-9\s-]/g, "").replace(/\s+/g, "-")}`}
+                    className="inline-flex items-center gap-2 text-sm font-bold text-[#083b26] hover:text-[#dca124] transition-colors"
                   >
                     <span>Read More</span>
-                    <FiArrowRight className="w-3.5 h-3.5" />
+                    <FiArrowRight className="w-4 h-4" />
                   </Link>
                 </div>
               </div>

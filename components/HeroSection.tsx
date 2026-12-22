@@ -47,24 +47,14 @@ function GlobeDome() {
           strokeWidth="0.9"
         />
         <path
-          d="M170 24V124"
-          stroke="rgba(255,255,255,0.3)"
-          strokeWidth="0.85"
-        />
-        <path
-          d="M46 92H294"
-          stroke="rgba(255,255,255,0.38)"
+          d="M52 92H288"
+          stroke="rgba(255,255,255,0.34)"
           strokeWidth="0.9"
         />
         <path
-          d="M78 62H262"
-          stroke="rgba(255,255,255,0.34)"
-          strokeWidth="0.85"
-        />
-        <path
-          d="M122 38H218"
+          d="M92 62H248"
           stroke="rgba(255,255,255,0.28)"
-          strokeWidth="0.8"
+          strokeWidth="0.85"
         />
       </svg>
 
@@ -110,7 +100,7 @@ export default function HeroSection({
         className="pointer-events-none absolute inset-0 hidden md:block"
         style={{
           background:
-            "linear-gradient(58deg, transparent 40%, rgba(16, 74, 48, 0.50) 40%, rgba(16, 74, 48, 0.50) 44%, rgba(3, 28, 18, 0.78) 44%, rgba(3, 28, 18, 0.78) 56%, rgba(10, 56, 36, 0.52) 56%, rgba(10, 56, 36, 0.52) 60%, transparent 60%)",
+            "linear-gradient(58deg, transparent 34%, rgba(16, 74, 48, 0.52) 34%, rgba(16, 74, 48, 0.52) 40%, rgba(3, 28, 18, 0.80) 40%, rgba(3, 28, 18, 0.80) 59%, rgba(10, 56, 36, 0.55) 59%, rgba(10, 56, 36, 0.55) 66%, transparent 66%)",
         }}
         aria-hidden="true"
       />

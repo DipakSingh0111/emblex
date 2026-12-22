@@ -80,7 +80,7 @@ export default function OurDestinations({
   items,
 }: OurDestinationsProps) {
   return (
-    <section id="destinations" className="py-10 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="destinations" className="py-6 md:py-10 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
         {/* Header Row */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
@@ -115,9 +115,10 @@ export default function OurDestinations({
         {/* 4 Destination Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {items.map((item) => (
-            <div
+            <Link
               key={item.id}
-              className="relative bg-[#fdfbf7] hover:bg-white rounded-xl p-6 border border-[#f1ece1] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_10px_28px_rgba(8,59,38,0.08)] transition-all duration-300 overflow-hidden"
+              href={`/destinations/${item.country.toLowerCase().trim().replace(/\s+/g, "-")}`}
+              className="block relative bg-[#fdfbf7] hover:bg-white rounded-xl p-6 border border-[#f1ece1] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_10px_28px_rgba(8,59,38,0.08)] transition-all duration-300 overflow-hidden"
             >
               {/* Top-right tapered gold corner accent */}
               <svg
@@ -151,7 +152,7 @@ export default function OurDestinations({
                   </li>
                 ))}
               </ul>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

@@ -30,7 +30,7 @@ export default function FaqSection({
   const [openId, setOpenId] = useState<string>(items[0]?.id ?? "");
 
   return (
-    <section id="faqs" className="pt-10 pb-4 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="faqs" className="pt-6 pb-4 md:pt-10 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         {/* Left Column */}
         <div className="lg:col-span-5">
@@ -54,12 +54,12 @@ export default function FaqSection({
             {description}
           </p>
 
-          <div className="mt-6 relative w-full max-w-[300px] aspect-square">
+          <div className="mt-4 relative w-full max-w-[420px] h-[260px]">
             <Image
               src={image}
               alt="Passport and travel illustration"
               fill
-              className="object-contain"
+              className="object-contain object-left"
             />
           </div>
         </div>

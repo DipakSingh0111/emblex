@@ -1,463 +1,1115 @@
 {
-  "topBar": {
-    "tagline": "Global Diplomatic Services",
-    "email": "info@xyz.com",
-    "phone": "+91 00000 00000",
-    "socials": [
-      {
-        "name": "facebook",
-        "href": "#facebook",
-        "label": "Facebook"
+  "categories": {
+    "Emblex": {
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "topBar": {
+              "section": "TopBar",
+              "variant": "EmblexTopBar1"
+            },
+            "navbar": {
+              "section": "Navbar",
+              "variant": "EmblexNavbar1"
+            },
+            "footer": {
+              "section": "Footer",
+              "variant": "EmblexFooter1"
+            }
+          },
+          "pages": {
+            "home": {
+              "name": "Home",
+              "components": [
+                {
+                  "section": "HeroSection",
+                  "variant": "EmblexHeroSection1"
+                },
+                {
+                  "section": "ServiceCards",
+                  "variant": "EmblexServiceCards1"
+                },
+                {
+                  "section": "AboutSection",
+                  "variant": "EmblexAboutSection1"
+                },
+                {
+                  "section": "OurServices",
+                  "variant": "EmblexOurServices1"
+                },
+                {
+                  "section": "OurDestinations",
+                  "variant": "EmblexOurDestinations1"
+                },
+                {
+                  "section": "WhyChooseUs",
+                  "variant": "EmblexWhyChooseUs1"
+                },
+                {
+                  "section": "CtaBanner",
+                  "variant": "EmblexCtaBanner1"
+                },
+                {
+                  "section": "Testimonials",
+                  "variant": "EmblexTestimonials1"
+                },
+                {
+                  "section": "LatestBlogs",
+                  "variant": "EmblexLatestBlogs1"
+                },
+                {
+                  "section": "FaqSection",
+                  "variant": "EmblexFaqSection1"
+                }
+              ]
+            },
+            "about": {
+              "name": "About Us",
+              "components": [
+                {
+                  "section": "PageBanner",
+                  "variant": "EmblexPageBanner1"
+                },
+                {
+                  "section": "AboutSection",
+                  "variant": "EmblexAboutSection1"
+                },
+                {
+                  "section": "WhyChooseUs",
+                  "variant": "EmblexWhyChooseUs1"
+                },
+                {
+                  "section": "CtaBanner",
+                  "variant": "EmblexCtaBanner1"
+                },
+                {
+                  "section": "Testimonials",
+                  "variant": "EmblexTestimonials1"
+                }
+              ]
+            },
+            "services": {
+              "name": "Services",
+              "components": [
+                {
+                  "section": "PageBanner",
+                  "variant": "EmblexPageBanner1"
+                },
+                {
+                  "section": "OurServices",
+                  "variant": "EmblexOurServices1"
+                },
+                {
+                  "section": "CtaBanner",
+                  "variant": "EmblexCtaBanner1"
+                }
+              ]
+            },
+            "destinations": {
+              "name": "Destinations",
+              "components": [
+                {
+                  "section": "PageBanner",
+                  "variant": "EmblexPageBanner1"
+                },
+                {
+                  "section": "OurDestinations",
+                  "variant": "EmblexOurDestinations1"
+                }
+              ]
+            },
+            "blogs": {
+              "name": "Blogs",
+              "components": [
+                {
+                  "section": "PageBanner",
+                  "variant": "EmblexPageBanner1"
+                },
+                {
+                  "section": "LatestBlogs",
+                  "variant": "EmblexLatestBlogs1"
+                }
+              ]
+            },
+            "contact": {
+              "name": "Contact Us",
+              "components": [
+                {
+                  "section": "PageBanner",
+                  "variant": "EmblexPageBanner1"
+                },
+                {
+                  "section": "ContactPage",
+                  "variant": "EmblexContactPage1"
+                }
+              ]
+            },
+            "enquire": {
+              "name": "Enquire Now",
+              "components": [
+                {
+                  "section": "PageBanner",
+                  "variant": "EmblexPageBanner1"
+                },
+                {
+                  "section": "EnquiryPage",
+                  "variant": "EmblexEnquiryPage1"
+                }
+              ]
+            }
+          }
+        }
       },
-      {
-        "name": "x",
-        "href": "#x",
-        "label": "X"
-      },
-      {
-        "name": "linkedin",
-        "href": "#linkedin",
-        "label": "LinkedIn"
-      },
-      {
-        "name": "instagram",
-        "href": "#instagram",
-        "label": "Instagram"
-      },
-      {
-        "name": "youtube",
-        "href": "#youtube",
-        "label": "YouTube"
+      "sections": {
+        "TopBar": {
+          "variants": {
+            "EmblexTopBar1": {
+              "tagline": "Global Diplomatic Services",
+              "email": "info@xyz.com",
+              "phone": "+91 00000 00000",
+              "socials": [
+                {
+                  "name": "facebook",
+                  "href": "https://www.facebook.com",
+                  "label": "Facebook"
+                },
+                {
+                  "name": "x",
+                  "href": "https://x.com",
+                  "label": "X"
+                },
+                {
+                  "name": "linkedin",
+                  "href": "https://www.linkedin.com",
+                  "label": "LinkedIn"
+                },
+                {
+                  "name": "instagram",
+                  "href": "https://www.instagram.com",
+                  "label": "Instagram"
+                },
+                {
+                  "name": "youtube",
+                  "href": "https://www.youtube.com",
+                  "label": "YouTube"
+                }
+              ]
+            }
+          }
+        },
+        "Navbar": {
+          "variants": {
+            "EmblexNavbar1": {
+              "brandName": "EMBLEX",
+              "brandSubtitle": "EMBASSIES & CONSULATES",
+              "links": [
+                {
+                  "label": "Home",
+                  "active": true,
+                  "href": "/"
+                },
+                {
+                  "label": "About Us",
+                  "active": false,
+                  "href": "/about"
+                },
+                {
+                  "label": "Services",
+                  "active": false,
+                  "href": "/services"
+                },
+                {
+                  "label": "Destinations",
+                  "active": false,
+                  "href": "/destinations"
+                },
+                {
+                  "label": "Blogs",
+                  "active": false,
+                  "href": "/blogs"
+                },
+                {
+                  "label": "Contact Us",
+                  "active": false,
+                  "href": "/contact"
+                }
+              ],
+              "cta": {
+                "label": "Enquire Now",
+                "href": "/enquire"
+              },
+              "resourceLinks": [
+                {
+                  "href": "/mission-and-vision",
+                  "label": "Mission and Vision"
+                },
+                {
+                  "href": "/awards",
+                  "label": "Awards & Recognition"
+                },
+                {
+                  "href": "/why-choose-us",
+                  "label": "Why Choose Us"
+                },
+                {
+                  "href": "/our-team",
+                  "label": "Our Team"
+                },
+                {
+                  "href": "/testimonials",
+                  "label": "Testimonials"
+                },
+                {
+                  "href": "/gallery",
+                  "label": "Gallery"
+                },
+                {
+                  "href": "/faqs",
+                  "label": "Faqs"
+                }
+              ]
+            }
+          }
+        },
+        "PageBanner": {
+          "variants": {
+            "EmblexPageBanner1": {
+              "defaultImage": "/images/hero-embassy.jpg"
+            }
+          }
+        },
+        "HeroSection": {
+          "variants": {
+            "EmblexHeroSection1": {
+              "backgroundImage": "/images/hero-embassy.jpg",
+              "backgroundAlt": "Embassy building exterior with flags",
+              "titlePrefix": "Your Gateway to",
+              "titleMain": "Embassy &",
+              "titleHighlight": "Consular",
+              "titleSuffix": " Services",
+              "services": [
+                "Visa Assistance",
+                "Consular Support",
+                "Travel Guidance"
+              ],
+              "description": "Reliable information, essential services, and support for your international travel and consular needs.",
+              "cta": {
+                "label": "Enquiry Now",
+                "href": "/enquire"
+              }
+            }
+          }
+        },
+        "ServiceCards": {
+          "variants": {
+            "EmblexServiceCards1": {
+              "cards": [
+                {
+                  "id": "01",
+                  "icon": "passport",
+                  "title": "Passport Services",
+                  "description": "Guidance and support for passport applications, renewals, and consular queries."
+                },
+                {
+                  "id": "02",
+                  "icon": "calendar",
+                  "title": "Enquiry Services",
+                  "description": "Submit your enquiry related to visas, documents, or other consular services.",
+                  "featured": true
+                },
+                {
+                  "id": "03",
+                  "icon": "visa",
+                  "title": "Visa Assistance",
+                  "description": "Get the right information and support for tourist, business, study, and other visa services."
+                }
+              ]
+            }
+          }
+        },
+        "AboutSection": {
+          "variants": {
+            "EmblexAboutSection1": {
+              "eyebrow": "ABOUT OUR AGENCY",
+              "titleLine1": "Expert Embassy & Visa",
+              "titleLine2Prefix": "Solutions for Your",
+              "titleLine2Highlight": "Global Journey",
+              "description": "EMBLEX provides reliable embassy and consular services, offering expert guidance and support for visas, passports, and travel documentationâ€”making your international journey smooth and hassle-free.",
+              "statsCount": "10K+",
+              "statsLabel": "Approved Student & Visa Applications",
+              "badgeText": "AWARD WINNING AGENCY",
+              "leftImage": "/images/images_01.jpg",
+              "rightImage": "/images/hero-embassy.jpg",
+              "features": [
+                {
+                  "id": "worldwide",
+                  "icon": "globe",
+                  "label": "Worldwide Visa Assistance"
+                },
+                {
+                  "id": "immigration",
+                  "icon": "landmark",
+                  "label": "Immigration Beyond Borders"
+                },
+                {
+                  "id": "emergency",
+                  "icon": "plane",
+                  "label": "Emergency Travel Document"
+                },
+                {
+                  "id": "reentry",
+                  "icon": "passport",
+                  "label": "Re-entry Permit"
+                }
+              ]
+            }
+          }
+        },
+        "OurServices": {
+          "variants": {
+            "EmblexOurServices1": {
+              "eyebrow": "OUR SERVICES",
+              "titleLine1": "Comprehensive Visa Services",
+              "titleLine2Prefix": "for Your",
+              "titleLine2Highlight": "Global Journey",
+              "description": "EMBLEX provides reliable and end-to-end visa solutions, offering expert guidance, document support, and application assistance for a smooth and hassle-free travel experience.",
+              "items": [
+                {
+                  "id": "tourist-visa",
+                  "icon": "tourist",
+                  "title": "Tourist Visa",
+                  "description": "Get expert assistance for your tourist visa application.",
+                  "href": "/services/tourist-visa"
+                },
+                {
+                  "id": "student-visa",
+                  "icon": "student",
+                  "title": "Student Visa",
+                  "description": "Complete guidance for student visa applications.",
+                  "href": "/services/student-visa"
+                },
+                {
+                  "id": "work-visa",
+                  "icon": "work",
+                  "title": "Work Visa",
+                  "description": "Professional support for work visa processing.",
+                  "href": "/services/work-visa"
+                },
+                {
+                  "id": "business-visa",
+                  "icon": "business",
+                  "title": "Business Visa",
+                  "description": "Hassle-free business visa application and documentation.",
+                  "href": "/services/business-visa"
+                },
+                {
+                  "id": "family-visa",
+                  "icon": "family",
+                  "title": "Family Visa",
+                  "description": "Visa assistance for family reunion and dependent travel.",
+                  "href": "/services/family-visa"
+                },
+                {
+                  "id": "transit-visa",
+                  "icon": "transit",
+                  "title": "Transit Visa",
+                  "description": "Support for transit visa applications and requirements.",
+                  "href": "/services/transit-visa"
+                },
+                {
+                  "id": "medical-visa",
+                  "icon": "medical",
+                  "title": "Medical Visa",
+                  "description": "Guidance for medical treatment visa applications.",
+                  "href": "/services/medical-visa"
+                },
+                {
+                  "id": "visa-extension",
+                  "icon": "extension",
+                  "title": "Visa Extension",
+                  "description": "Assistance with visa renewal and extension services.",
+                  "href": "/services/visa-extension"
+                }
+              ]
+            }
+          }
+        },
+        "OurDestinations": {
+          "variants": {
+            "EmblexOurDestinations1": {
+              "eyebrow": "OUR DESTINATIONS",
+              "titleLine1": "Explore Top Destinations",
+              "titleLine2Prefix": "for Your",
+              "titleLine2Highlight": "Global Journey",
+              "cta": {
+                "label": "View All Destinations",
+                "href": "#destinations"
+              },
+              "items": [
+                {
+                  "id": "canada",
+                  "country": "Canada",
+                  "flag": "ca",
+                  "visas": [
+                    "Tourist Visa",
+                    "Student Visa",
+                    "Work Visa"
+                  ]
+                },
+                {
+                  "id": "bangladesh",
+                  "country": "Bangladesh",
+                  "flag": "bd",
+                  "visas": [
+                    "Tourist Visa",
+                    "Business Visa",
+                    "Family Visa"
+                  ]
+                },
+                {
+                  "id": "australia",
+                  "country": "Australia",
+                  "flag": "au",
+                  "visas": [
+                    "Tourist Visa",
+                    "Student Visa",
+                    "Work Visa"
+                  ]
+                },
+                {
+                  "id": "united-kingdom",
+                  "country": "United Kingdom",
+                  "flag": "uk",
+                  "visas": [
+                    "Tourist Visa",
+                    "Student Visa",
+                    "Work Visa"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "EmblexWhyChooseUs1": {
+              "eyebrow": "WHY CHOOSE US",
+              "titleLine1": "Your Trusted Visa Partner",
+              "titleLine2Prefix": "for a",
+              "titleLine2Highlight": "Global Journey",
+              "description": "With expert guidance, transparent processes, and personalized support, we make your visa application simple, reliable, and stress-free.",
+              "image": "/images/why-choose-us.jpg",
+              "imageAlt": "Dark green passports with miniature airplane",
+              "features": [
+                {
+                  "id": "expert-guidance",
+                  "icon": "guidance",
+                  "title": "Expert Guidance",
+                  "description": "Professional support at every step of your visa process."
+                },
+                {
+                  "id": "simple-transparent",
+                  "icon": "transparent",
+                  "title": "Simple & Transparent",
+                  "description": "Clear requirements, fair process, and no hidden steps."
+                },
+                {
+                  "id": "reliable-secure",
+                  "icon": "secure",
+                  "title": "Reliable & Secure",
+                  "description": "Your documents and information are handled with complete care."
+                },
+                {
+                  "id": "dedicated-support",
+                  "icon": "support",
+                  "title": "Dedicated Support",
+                  "description": "A responsive team always ready to assist you."
+                }
+              ]
+            }
+          }
+        },
+        "CtaBanner": {
+          "variants": {
+            "EmblexCtaBanner1": {
+              "line1": "We Provide End-to-End Visa Services",
+              "line2Prefix": "to Turn Your",
+              "line2Highlight": "Global Journey",
+              "line2Suffix": "Into Success",
+              "cta": {
+                "label": "Enquire Now",
+                "href": "/enquire"
+              },
+              "resourceLinks": [
+                {
+                  "label": "About Us",
+                  "href": "/about"
+                },
+                {
+                  "label": "Mission and Vision",
+                  "href": "/mission-and-vision"
+                },
+                {
+                  "label": "Awards & Recognition",
+                  "href": "/awards"
+                },
+                {
+                  "label": "Why Choose Us",
+                  "href": "/why-choose-us"
+                },
+                {
+                  "label": "Gallery",
+                  "href": "/gallery"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "EmblexTestimonials1": {
+              "eyebrow": "TESTIMONIALS",
+              "titlePrefix": "What Our Clients Say",
+              "titleHighlight": "About Us",
+              "items": [
+                {
+                  "id": "1",
+                  "name": "Ronald Richards",
+                  "role": "Software Engineer",
+                  "initials": "RR",
+                  "rating": 5,
+                  "quote": "Great experience! The team guided me through every step of my visa process and made it completely hassle-free."
+                },
+                {
+                  "id": "2",
+                  "name": "Brooklyn Simmons",
+                  "role": "Marketing Executive",
+                  "initials": "BS",
+                  "rating": 5,
+                  "quote": "Their expertise and support were outstanding. My visa was approved without any delays. Highly recommended!"
+                },
+                {
+                  "id": "3",
+                  "name": "Ronald Richards",
+                  "role": "Business Owner",
+                  "initials": "RR",
+                  "rating": 5,
+                  "quote": "Professional, transparent, and very helpful. They made the entire visa application process smooth and stress-free."
+                },
+                {
+                  "id": "4",
+                  "name": "Priya Sharma",
+                  "role": "Graduate Student",
+                  "initials": "PS",
+                  "rating": 5,
+                  "quote": "EMBLEX helped me with my student visa documentation and interview prep. Got my approval in record time!"
+                },
+                {
+                  "id": "5",
+                  "name": "Arjun Mehta",
+                  "role": "Product Manager",
+                  "initials": "AM",
+                  "rating": 5,
+                  "quote": "Clear communication and zero hidden steps. Their team handled my business visa renewal effortlessly."
+                },
+                {
+                  "id": "6",
+                  "name": "Elena Rostova",
+                  "role": "Travel Consultant",
+                  "initials": "ER",
+                  "rating": 5,
+                  "quote": "Always reliable for consular queries and tourist visas. Their guidance saved us weeks of waiting."
+                }
+              ]
+            }
+          }
+        },
+        "LatestBlogs": {
+          "variants": {
+            "EmblexLatestBlogs1": {
+              "titlePrefix": "Latest Visa Updates",
+              "titleHighlight": "& Insights",
+              "description": "Stay informed with the latest visa news, expert tips, and guidance for a smooth application journey.",
+              "items": [
+                {
+                  "id": "blog-1",
+                  "category": "Visa Guide",
+                  "date": "Dec 10, 2026",
+                  "title": "Step-by-Step Guide to a Successful Visa Application",
+                  "image": "/images/images_03.jpg",
+                  "href": "#blog-1"
+                },
+                {
+                  "id": "blog-2",
+                  "category": "Travel Tips",
+                  "date": "Dec 08, 2026",
+                  "title": "Top Documents You Need for a Visa Approval",
+                  "image": "/images/images_04.jpg",
+                  "href": "#blog-2"
+                },
+                {
+                  "id": "blog-3",
+                  "category": "Visa Updates",
+                  "date": "Dec 05, 2026",
+                  "title": "Latest Visa Changes for Australia in 2026",
+                  "image": "/images/images_05.jpg",
+                  "href": "#blog-3"
+                }
+              ]
+            }
+          }
+        },
+        "FaqSection": {
+          "variants": {
+            "EmblexFaqSection1": {
+              "eyebrow": "FAQs",
+              "titleLine1": "Frequently Asked",
+              "titleLine2Highlight": "Questions",
+              "description": "Find answers to the most common questions about our visa services, process, and requirements.",
+              "image": "/images/faq-passport.jpg",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "What types of visas do you assist with?",
+                  "answer": "We assist with a wide range of visas, including tourist visas, student visas, work visas, business visas, and family or dependent visas."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "How long does the visa application process take?",
+                  "answer": "Processing times vary by destination and visa category, typically ranging from 5 to 20 business days. We provide estimated timelines before you apply."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "What documents are required for a visa application?",
+                  "answer": "Commonly required documents include a valid passport, completed application form, photographs, financial statements, and travel or invitation details."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "Do you provide help with visa interview preparation?",
+                  "answer": "Yes, our team offers mock interview sessions and guidance on commonly asked consular questions to help you feel confident."
+                },
+                {
+                  "id": "faq-5",
+                  "question": "Can you assist with visa application rejections?",
+                  "answer": "Yes, we review rejection reasons, help address missing documentation or errors, and guide you through the re-application or appeal process."
+                }
+              ]
+            }
+          }
+        },
+        "MissionVisionSection": {
+          "variants": {
+            "EmblexMissionVision1": {
+              "bannerTitle": "Mission and Vision",
+              "bannerBreadcrumb": "Mission and Vision",
+              "mission": {
+                "titlePrefix": "Our",
+                "titleHighlight": "Mission",
+                "description": "To provide reliable, transparent, and personalized visa and immigration services that make global travel, study, and work opportunities accessible for everyone.",
+                "image": "/images/images_06.jpg"
+              },
+              "vision": {
+                "titlePrefix": "Our",
+                "titleHighlight": "Vision",
+                "description": "To be a globally trusted visa service provider, empowering individuals and businesses to connect with new opportunities across borders.",
+                "image": "/images/images_07.jpg"
+              }
+            }
+          }
+        },
+        "AwardsSection": {
+          "variants": {
+            "EmblexAwards1": {
+              "bannerTitle": "Awards & Recognition",
+              "bannerBreadcrumb": "Awards & Recognition",
+              "titlePrefix": "Awards &",
+              "titleHighlight": "Recognition",
+              "description": "Our commitment to excellence in visa and immigration services has earned us industry recognition and the trust of clients worldwide.",
+              "items": [
+                {
+                  "id": "1",
+                  "title": "Excellence in Visa Services",
+                  "year": "2025",
+                  "image": "/images/awards_01.jpg"
+                },
+                {
+                  "id": "2",
+                  "title": "Trusted Immigration Partner",
+                  "year": "2024",
+                  "image": "/images/awards_02.jpg"
+                },
+                {
+                  "id": "3",
+                  "title": "Global Service Excellence",
+                  "year": "2023",
+                  "image": "/images/awards_03.jpg"
+                },
+                {
+                  "id": "4",
+                  "title": "Outstanding Client Support",
+                  "year": "2022",
+                  "image": "/images/awards_07.jpg"
+                },
+                {
+                  "id": "5",
+                  "title": "Customer Choice Award",
+                  "year": "2021",
+                  "image": "/images/awards_08.jpg"
+                },
+                {
+                  "id": "6",
+                  "title": "Best Consultancy in Immigration",
+                  "year": "2020",
+                  "image": "/images/awards_09.jpg"
+                }
+              ]
+            }
+          }
+        },
+        "GallerySection": {
+          "variants": {
+            "EmblexGallery1": {
+              "bannerTitle": "Gallery",
+              "bannerBreadcrumb": "Gallery",
+              "titlePrefix": "Our",
+              "titleHighlight": "Gallery",
+              "description": "A glimpse of our work, client meetings, visa approvals, and successful journeys around the world.",
+              "items": [
+                {
+                  "id": "gallery-1",
+                  "src": "/images/images_01.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 1"
+                },
+                {
+                  "id": "gallery-2",
+                  "src": "/images/images_02.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 2"
+                },
+                {
+                  "id": "gallery-3",
+                  "src": "/images/images_03.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 3"
+                },
+                {
+                  "id": "gallery-4",
+                  "src": "/images/images_04.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 4"
+                },
+                {
+                  "id": "gallery-5",
+                  "src": "/images/images_05.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 5"
+                },
+                {
+                  "id": "gallery-6",
+                  "src": "/images/images_06.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 6"
+                },
+                {
+                  "id": "gallery-7",
+                  "src": "/images/images_07.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 7"
+                },
+                {
+                  "id": "gallery-8",
+                  "src": "/images/images_08.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 8"
+                },
+                {
+                  "id": "gallery-9",
+                  "src": "/images/images_01.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 9"
+                },
+                {
+                  "id": "gallery-10",
+                  "src": "/images/images_02.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 10"
+                },
+                {
+                  "id": "gallery-11",
+                  "src": "/images/images_03.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 11"
+                },
+                {
+                  "id": "gallery-12",
+                  "src": "/images/images_04.jpg",
+                  "alt": "EMBLEX Visa & Consular Gallery 12"
+                }
+              ]
+            }
+          }
+        },
+        "TeamSection": {
+          "variants": {
+            "EmblexTeam1": {
+              "bannerTitle": "Our Team",
+              "bannerBreadcrumb": "Our Team",
+              "titlePrefix": "Our",
+              "titleHighlight": "Team",
+              "description": "Meet our experienced professionals dedicated to making your visa and immigration journey smooth and successful.",
+              "members": [
+                {
+                  "id": "1",
+                  "name": "Rahul Mehta",
+                  "role": "Founder & CEO",
+                  "image": "/images/team_01.jpg"
+                },
+                {
+                  "id": "2",
+                  "name": "Priya Sharma",
+                  "role": "Visa Consultant",
+                  "image": "/images/team_02.jpg"
+                },
+                {
+                  "id": "3",
+                  "name": "Amit Verma",
+                  "role": "Immigration Advisor",
+                  "image": "/images/team_03.jpg"
+                },
+                {
+                  "id": "4",
+                  "name": "Neha Kapoor",
+                  "role": "Client Relationship Manager",
+                  "image": "/images/team_04.jpg"
+                },
+                {
+                  "id": "5",
+                  "name": "Vikram Singh",
+                  "role": "Documentation Specialist",
+                  "image": "/images/team_05.jpg"
+                },
+                {
+                  "id": "6",
+                  "name": "Ananya Gupta",
+                  "role": "Application Expert",
+                  "image": "/images/team_06.jpg"
+                },
+                {
+                  "id": "7",
+                  "name": "Rohit Das",
+                  "role": "Process Coordinator",
+                  "image": "/images/team_07.jpg"
+                },
+                {
+                  "id": "8",
+                  "name": "Kavita Rao",
+                  "role": "Visa Support Executive",
+                  "image": "/images/team_08.jpg"
+                }
+              ]
+            }
+          }
+        },
+        "ContactPage": {
+          "variants": {
+            "EmblexContactPage1": {
+              "bannerTitle": "Contact Us",
+              "bannerBreadcrumb": "Contact Us",
+              "titlePrefix": "Get in Touch with",
+              "titleHighlight": "EMBLEX",
+              "description": "Have questions about visas or immigration? Our team is here to help. Reach out to us, and we'll get back to you as soon as possible.",
+              "image": "/images/contact-office.jpg",
+              "services": [
+                "Tourist Visa",
+                "Student Visa",
+                "Work Visa",
+                "Business Visa",
+                "Family Visa",
+                "Passport Services"
+              ],
+              "office": {
+                "title": "Our Office Address",
+                "address": "1240 Heartland Ave, Suite 200, Des Moines, IA 50309, USA"
+              },
+              "phone": {
+                "title": "Phone Number",
+                "lines": [
+                  "+91 00000 00000"
+                ]
+              },
+              "email": {
+                "title": "Email Address",
+                "lines": [
+                  "info@xyz.com"
+                ]
+              },
+              "mapTitle": "EMBLEX Immigration Services"
+            }
+          }
+        },
+        "PrivacyPolicyPage": {
+          "variants": {
+            "EmblexPrivacyPolicy1": {
+              "bannerTitle": "Privacy Policy",
+              "bannerBreadcrumb": "Privacy Policy",
+              "titlePrefix": "Privacy",
+              "titleHighlight": "Policy",
+              "description": "Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your personal information.",
+              "lastUpdated": "January 10, 2026",
+              "sections": [
+                {
+                  "title": "Information We Collect",
+                  "body": "We may collect personal details such as your name, email address, phone number, and other information you provide through our forms, inquiries, or communications."
+                },
+                {
+                  "title": "How We Use Your Information",
+                  "body": "The information we collect is used to provide our services, respond to your inquiries, process applications, and keep you informed about relevant updates."
+                },
+                {
+                  "title": "Data Security",
+                  "body": "We implement appropriate security measures to protect your personal information from unauthorized access, alteration, or disclosure."
+                },
+                {
+                  "title": "Information Sharing",
+                  "body": "We do not sell or share your personal information with third parties, except when required by law or to provide our services (such as visa processing or institutional communication)."
+                },
+                {
+                  "title": "Cookies",
+                  "body": "Our website may use cookies to enhance your browsing experience, understand website usage, and improve our services."
+                },
+                {
+                  "title": "Updates to This Policy",
+                  "body": "We may update this Privacy Policy from time to time. The revised policy will be posted on this page with the updated date."
+                }
+              ]
+            }
+          }
+        },
+        "EnquiryPage": {
+          "variants": {
+            "EmblexEnquiryPage1": {
+              "bannerBreadcrumb": "Enquire Now",
+              "description": "Share your details with us and our experts will get in touch to guide you with the right visa, course, and destination options.",
+              "titleLine2Highlight": "Global Journey",
+              "titleLine2Prefix": "Towards Your",
+              "eyebrow": "ENQUIRE NOW",
+              "bannerTitle": "Enquire Now",
+              "titleLine1": "Take the First Step",
+              "phone": "+91 00000 00000",
+              "email": "info@xyz.com"
+            }
+          }
+        },
+        "Footer": {
+          "variants": {
+            "EmblexFooter1": {
+              "brandName": "EMBLEX",
+              "brandSubtitle": "EMBASSIES & CONSULATES",
+              "description": "Your trusted visa partner for hassle-free application, guidance and end-to-end support across top destinations.",
+              "socials": [
+                {
+                  "name": "facebook",
+                  "href": "https://www.facebook.com",
+                  "label": "Facebook"
+                },
+                {
+                  "name": "instagram",
+                  "href": "https://www.instagram.com",
+                  "label": "Instagram"
+                },
+                {
+                  "name": "linkedin",
+                  "href": "https://www.linkedin.com",
+                  "label": "LinkedIn"
+                },
+                {
+                  "name": "youtube",
+                  "href": "https://www.youtube.com",
+                  "label": "YouTube"
+                }
+              ],
+              "columns": [
+                {
+                  "links": [
+                    {
+                      "href": "/",
+                      "label": "Home"
+                    },
+                    {
+                      "href": "/about",
+                      "label": "About Us"
+                    },
+                    {
+                      "href": "/services",
+                      "label": "Services"
+                    },
+                    {
+                      "href": "/mission-and-vision",
+                      "label": "Mission and Vision"
+                    },
+                    {
+                      "href": "/awards",
+                      "label": "Awards"
+                    }
+                  ],
+                  "title": "Quick Links"
+                },
+                {
+                  "links": [
+                    {
+                      "href": "/why-choose-us",
+                      "label": "Why Choose us"
+                    },
+                    {
+                      "href": "/our-team",
+                      "label": "Our Team"
+                    },
+                    {
+                      "href": "/destinations",
+                      "label": "Destinations"
+                    },
+                    {
+                      "href": "/gallery",
+                      "label": "Gallery"
+                    },
+                    {
+                      "href": "/testimonials",
+                      "label": "Testimonials"
+                    }
+                  ],
+                  "title": "Our Company"
+                },
+                {
+                  "links": [
+                    {
+                      "href": "/faqs",
+                      "label": "Faqs"
+                    },
+                    {
+                      "href": "/blogs",
+                      "label": "Blogs"
+                    },
+                    {
+                      "href": "/contact",
+                      "label": "Contact Us"
+                    },
+                    {
+                      "href": "/privacy-policy",
+                      "label": "Privacy Policy"
+                    },
+                    {
+                      "href": "/terms-and-conditions",
+                      "label": "Terms and Conditions"
+                    },
+                    {
+                      "href": "/disclaimer",
+                      "label": "Disclaimer"
+                    }
+                  ],
+                  "title": "Useful Links"
+                }
+              ],
+              "contact": {
+                "title": "Contact Us",
+                "address": "1240 Heartland Ave, Suite 200, Des Moines, IA 50309, USA",
+                "phone": "+91 00000 00000",
+                "email": "info@xyz.com"
+              },
+              "copyright": "copyright © 2026 VisaServices. All Rights Reserved."
+            }
+          }
+        }
       }
-    ]
-  },
-  "navbar": {
-    "brandName": "EMBLEX",
-    "brandSubtitle": "EMBASSIES & CONSULATES",
-    "links": [
-      {
-        "label": "Home",
-        "href": "#home",
-        "active": true
-      },
-      {
-        "label": "About Us",
-        "href": "#about",
-        "active": false
-      },
-      {
-        "label": "Services",
-        "href": "#services",
-        "active": false
-      },
-      {
-        "label": "Destinations",
-        "href": "#destinations",
-        "active": false
-      },
-      {
-        "label": "Testimonials",
-        "href": "#testimonials",
-        "active": false
-      },
-      {
-        "label": "Blogs",
-        "href": "#blogs",
-        "active": false
-      },
-      {
-        "label": "Gallery",
-        "href": "#gallery",
-        "active": false
-      },
-      {
-        "label": "Faqs",
-        "href": "#faqs",
-        "active": false
-      },
-      {
-        "label": "Contact Us",
-        "href": "#contact",
-        "active": false
-      }
-    ],
-    "cta": {
-      "label": "Enquire Now",
-      "href": "#enquire"
     }
-  },
-  "hero": {
-    "backgroundImage": "/images/hero-embassy.jpg",
-    "backgroundAlt": "Embassy building exterior with flags",
-    "titlePrefix": "Your Gateway to",
-    "titleMain": "Embassy &",
-    "titleHighlight": "Consular",
-    "titleSuffix": " Services",
-    "services": [
-      "Visa Assistance",
-      "Consular Support",
-      "Travel Guidance"
-    ],
-    "description": "Reliable information, essential services, and support for your international travel and consular needs.",
-    "cta": {
-      "label": "Enquiry Now",
-      "href": "#enquire"
-    }
-  },
-  "serviceCards": [
-    {
-      "id": "01",
-      "icon": "passport",
-      "title": "Passport Services",
-      "description": "Guidance and support for passport applications, renewals, and consular queries."
-    },
-    {
-      "id": "02",
-      "icon": "calendar",
-      "title": "Enquiry Services",
-      "description": "Submit your enquiry related to visas, documents, or other consular services.",
-      "featured": true
-    },
-    {
-      "id": "03",
-      "icon": "visa",
-      "title": "Visa Assistance",
-      "description": "Get the right information and support for tourist, business, study, and other visa services."
-    }
-  ],
-  "aboutSection": {
-    "eyebrow": "ABOUT OUR AGENCY",
-    "titleLine1": "Expert Embassy & Visa",
-    "titleLine2Prefix": "Solutions for Your",
-    "titleLine2Highlight": "Global Journey",
-    "description": "EMBLEX provides reliable embassy and consular services, offering expert guidance and support for visas, passports, and travel documentation—making your international journey smooth and hassle-free.",
-    "statsCount": "10K+",
-    "statsLabel": "Approved Student & Visa Applications",
-    "badgeText": "AWARD WINNING AGENCY",
-    "leftImage": "/images/hero-embassy.jpg",
-    "rightImage": "/images/hero-embassy.jpg",
-    "features": [
-      { "id": "worldwide", "icon": "globe", "label": "Worldwide Visa Assistance" },
-      { "id": "immigration", "icon": "landmark", "label": "Immigration Beyond Borders" },
-      { "id": "emergency", "icon": "plane", "label": "Emergency Travel Document" },
-      { "id": "reentry", "icon": "passport", "label": "Re-entry Permit" }
-    ]
-  },
-  "footer": {
-    "brandName": "EMBLEX",
-    "brandSubtitle": "EMBASSIES & CONSULATES",
-    "description": "Your trusted visa partner for hassle-free application, guidance and end-to-end support across top destinations.",
-    "socials": [
-      { "name": "facebook", "href": "#facebook", "label": "Facebook" },
-      { "name": "instagram", "href": "#instagram", "label": "Instagram" },
-      { "name": "linkedin", "href": "#linkedin", "label": "LinkedIn" },
-      { "name": "youtube", "href": "#youtube", "label": "YouTube" }
-    ],
-    "columns": [
-      {
-        "title": "Quick Links",
-        "links": [
-          { "label": "Home", "href": "#home" },
-          { "label": "About Us", "href": "#about" },
-          { "label": "Services", "href": "#services" },
-          { "label": "Mission and Vision", "href": "#mission" },
-          { "label": "Awards", "href": "#awards" }
-        ]
-      },
-      {
-        "title": "Our Company",
-        "links": [
-          { "label": "Why Choose us", "href": "#why-choose-us" },
-          { "label": "Our Team", "href": "#team" },
-          { "label": "Destinations", "href": "#destinations" },
-          { "label": "Gallery", "href": "#gallery" },
-          { "label": "Testimonials", "href": "#testimonials" }
-        ]
-      },
-      {
-        "title": "Useful Links",
-        "links": [
-          { "label": "Faqs", "href": "#faqs" },
-          { "label": "Blogs", "href": "#blogs" },
-          { "label": "Contact Us", "href": "#contact" },
-          { "label": "Privacy Policy", "href": "#privacy-policy" },
-          { "label": "Terms and Conditions", "href": "#terms" },
-          { "label": "Disclaimer", "href": "#disclaimer" }
-        ]
-      }
-    ],
-    "contact": {
-      "title": "Contact Us",
-      "address": "New Delhi, India",
-      "phone": "+91 98765 43210",
-      "email": "info@visaservices.com"
-    },
-    "copyright": "© 2026 VisaServices. All Rights Reserved."
-  },
-  "ourServices": {
-    "eyebrow": "OUR SERVICES",
-    "titleLine1": "Comprehensive Visa Services",
-    "titleLine2Prefix": "for Your",
-    "titleLine2Highlight": "Global Journey",
-    "description": "EMBLEX provides reliable and end-to-end visa solutions, offering expert guidance, document support, and application assistance for a smooth and hassle-free travel experience.",
-    "items": [
-      {
-        "id": "tourist-visa",
-        "icon": "tourist",
-        "title": "Tourist Visa",
-        "description": "Get expert assistance for your tourist visa application.",
-        "href": "#tourist-visa"
-      },
-      {
-        "id": "student-visa",
-        "icon": "student",
-        "title": "Student Visa",
-        "description": "Complete guidance for student visa applications.",
-        "href": "#student-visa"
-      },
-      {
-        "id": "work-visa",
-        "icon": "work",
-        "title": "Work Visa",
-        "description": "Professional support for work visa processing.",
-        "href": "#work-visa"
-      },
-      {
-        "id": "business-visa",
-        "icon": "business",
-        "title": "Business Visa",
-        "description": "Hassle-free business visa application and documentation.",
-        "href": "#business-visa"
-      },
-      {
-        "id": "family-visa",
-        "icon": "family",
-        "title": "Family Visa",
-        "description": "Visa assistance for family reunion and dependent travel.",
-        "href": "#family-visa"
-      },
-      {
-        "id": "transit-visa",
-        "icon": "transit",
-        "title": "Transit Visa",
-        "description": "Support for transit visa applications and requirements.",
-        "href": "#transit-visa"
-      },
-      {
-        "id": "medical-visa",
-        "icon": "medical",
-        "title": "Medical Visa",
-        "description": "Guidance for medical treatment visa applications.",
-        "href": "#medical-visa"
-      },
-      {
-        "id": "visa-extension",
-        "icon": "extension",
-        "title": "Visa Extension",
-        "description": "Assistance with visa renewal and extension services.",
-        "href": "#visa-extension"
-      }
-    ]
-  },
-  "ourDestinations": {
-    "eyebrow": "OUR DESTINATIONS",
-    "titleLine1": "Explore Top Destinations",
-    "titleLine2Prefix": "for Your",
-    "titleLine2Highlight": "Global Journey",
-    "cta": {
-      "label": "View All Destinations",
-      "href": "#destinations"
-    },
-    "items": [
-      {
-        "id": "canada",
-        "country": "Canada",
-        "flag": "ca",
-        "visas": ["Tourist Visa", "Student Visa", "Work Visa"]
-      },
-      {
-        "id": "bangladesh",
-        "country": "Bangladesh",
-        "flag": "bd",
-        "visas": ["Tourist Visa", "Business Visa", "Family Visa"]
-      },
-      {
-        "id": "australia",
-        "country": "Australia",
-        "flag": "au",
-        "visas": ["Tourist Visa", "Student Visa", "Work Visa"]
-      },
-      {
-        "id": "united-kingdom",
-        "country": "United Kingdom",
-        "flag": "uk",
-        "visas": ["Tourist Visa", "Student Visa", "Work Visa"]
-      }
-    ]
-  },
-  "whyChooseUs": {
-    "eyebrow": "WHY CHOOSE US",
-    "titleLine1": "Your Trusted Visa Partner",
-    "titleLine2Prefix": "for a",
-    "titleLine2Highlight": "Global Journey",
-    "description": "With expert guidance, transparent processes, and personalized support, we make your visa application simple, reliable, and stress-free.",
-    "image": "/images/why-choose-us.jpg",
-    "imageAlt": "Dark green passports with miniature airplane",
-    "features": [
-      {
-        "id": "expert-guidance",
-        "icon": "guidance",
-        "title": "Expert Guidance",
-        "description": "Professional support at every step of your visa process."
-      },
-      {
-        "id": "simple-transparent",
-        "icon": "transparent",
-        "title": "Simple & Transparent",
-        "description": "Clear requirements, fair process, and no hidden steps."
-      },
-      {
-        "id": "reliable-secure",
-        "icon": "secure",
-        "title": "Reliable & Secure",
-        "description": "Your documents and information are handled with complete care."
-      },
-      {
-        "id": "dedicated-support",
-        "icon": "support",
-        "title": "Dedicated Support",
-        "description": "A responsive team always ready to assist you."
-      }
-    ]
-  },
-  "ctaBanner": {
-    "line1": "We Provide End-to-End Visa Services",
-    "line2Prefix": "to Turn Your",
-    "line2Highlight": "Global Journey",
-    "line2Suffix": "Into Success",
-    "cta": {
-      "label": "Enquire Now",
-      "href": "#enquire"
-    }
-  },
-  "testimonials": {
-    "eyebrow": "TESTIMONIALS",
-    "titlePrefix": "What Our Clients Say",
-    "titleHighlight": "About Us",
-    "items": [
-      {
-        "id": "1",
-        "name": "Ronald Richards",
-        "role": "Software Engineer",
-        "initials": "RR",
-        "rating": 5,
-        "quote": "Great experience! The team guided me through every step of my visa process and made it completely hassle-free."
-      },
-      {
-        "id": "2",
-        "name": "Brooklyn Simmons",
-        "role": "Marketing Executive",
-        "initials": "BS",
-        "rating": 5,
-        "quote": "Their expertise and support were outstanding. My visa was approved without any delays. Highly recommended!"
-      },
-      {
-        "id": "3",
-        "name": "Ronald Richards",
-        "role": "Business Owner",
-        "initials": "RR",
-        "rating": 5,
-        "quote": "Professional, transparent, and very helpful. They made the entire visa application process smooth and stress-free."
-      },
-      {
-        "id": "4",
-        "name": "Priya Sharma",
-        "role": "Graduate Student",
-        "initials": "PS",
-        "rating": 5,
-        "quote": "EMBLEX helped me with my student visa documentation and interview prep. Got my approval in record time!"
-      },
-      {
-        "id": "5",
-        "name": "Arjun Mehta",
-        "role": "Product Manager",
-        "initials": "AM",
-        "rating": 5,
-        "quote": "Clear communication and zero hidden steps. Their team handled my business visa renewal effortlessly."
-      },
-      {
-        "id": "6",
-        "name": "Elena Rostova",
-        "role": "Travel Consultant",
-        "initials": "ER",
-        "rating": 5,
-        "quote": "Always reliable for consular queries and tourist visas. Their guidance saved us weeks of waiting."
-      }
-    ]
-  },
-  "blogs": {
-    "titlePrefix": "Latest Visa Updates",
-    "titleHighlight": "& Insights",
-    "description": "Stay informed with the latest visa news, expert tips, and guidance for a smooth application journey.",
-    "items": [
-      {
-        "id": "blog-1",
-        "category": "Visa Guide",
-        "date": "Dec 10, 2026",
-        "title": "Step-by-Step Guide to a Successful Visa Application",
-        "image": "/images/hero-embassy.jpg",
-        "href": "#blog-1"
-      },
-      {
-        "id": "blog-2",
-        "category": "Travel Tips",
-        "date": "Dec 08, 2026",
-        "title": "Top Documents You Need for a Visa Approval",
-        "image": "/images/hero-embassy.jpg",
-        "href": "#blog-2"
-      },
-      {
-        "id": "blog-3",
-        "category": "Visa Updates",
-        "date": "Dec 05, 2026",
-        "title": "Latest Visa Changes for Australia in 2026",
-        "image": "/images/hero-embassy.jpg",
-        "href": "#blog-3"
-      }
-    ]
-  },
-  "faqs": {
-    "eyebrow": "FAQs",
-    "titleLine1": "Frequently Asked",
-    "titleLine2Highlight": "Questions",
-    "description": "Find answers to the most common questions about our visa services, process, and requirements.",
-    "image": "/images/why-choose-us.jpg",
-    "items": [
-      {
-        "id": "faq-1",
-        "question": "What types of visas do you assist with?",
-        "answer": "We assist with a wide range of visas, including tourist visas, student visas, work visas, business visas, and family or dependent visas."
-      },
-      {
-        "id": "faq-2",
-        "question": "How long does the visa application process take?",
-        "answer": "Processing times vary by destination and visa category, typically ranging from 5 to 20 business days. We provide estimated timelines before you apply."
-      },
-      {
-        "id": "faq-3",
-        "question": "What documents are required for a visa application?",
-        "answer": "Commonly required documents include a valid passport, completed application form, photographs, financial statements, and travel or invitation details."
-      },
-      {
-        "id": "faq-4",
-        "question": "Do you provide help with visa interview preparation?",
-        "answer": "Yes, our team offers mock interview sessions and guidance on commonly asked consular questions to help you feel confident."
-      },
-      {
-        "id": "faq-5",
-        "question": "Can you assist with visa application rejections?",
-        "answer": "Yes, we review rejection reasons, help address missing documentation or errors, and guide you through the re-application or appeal process."
-      }
-    ]
   }
 }

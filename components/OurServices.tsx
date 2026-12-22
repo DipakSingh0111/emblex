@@ -61,7 +61,7 @@ export default function OurServices({
   items,
 }: OurServicesProps) {
   return (
-    <section id="services" className="py-10 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="services" className="py-6 md:py-10 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
@@ -94,8 +94,9 @@ export default function OurServices({
         {/* 4x2 Services Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {items.map((item) => (
-            <div
+            <Link
               key={item.id}
+              href={`/services/${item.title.toLowerCase().trim().replace(/\s+/g, "-")}`}
               className="group relative bg-[#fdfbf7] hover:bg-white rounded-xl p-5 border border-[#f1ece1] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_10px_28px_rgba(8,59,38,0.08)] transition-all duration-300 flex items-start gap-4 overflow-hidden"
             >
               {/* Top-right tapered gold corner accent */}
@@ -123,17 +124,14 @@ export default function OurServices({
                 <p className="text-xs text-[#4b5563] leading-relaxed mb-3">
                   {item.description}
                 </p>
-                <Link
-                  href={item.href}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#14221b] hover:text-[#063b25] w-fit group/link"
-                >
+                <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#14221b] group-hover:text-[#063b25] w-fit">
                   <span className="border-b border-[#9ca3af] pb-0.5">
                     Read More
                   </span>
-                  <FiArrowRight className="w-3.5 h-3.5 text-[#dca124] group-hover/link:translate-x-0.5 transition-transform" />
-                </Link>
+                  <FiArrowRight className="w-3.5 h-3.5 text-[#dca124] group-hover:translate-x-0.5 transition-transform" />
+                </span>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

@@ -26,7 +26,18 @@ export default function Testimonials({
   items,
 }: TestimonialsProps) {
   const [activeIndex, setActiveIndex] = useState(0);
-  const maxIndex = Math.max(0, items.length - 3);
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const checkMobile = () => setIsMobile(window.innerWidth < 768);
+    checkMobile();
+    window.addEventListener("resize", checkMobile);
+    return () => window.removeEventListener("resize", checkMobile);
+  }, []);
+
+  const visibleCount = isMobile ? 1 : 3;
+  const maxIndex = Math.max(0, items.length - visibleCount);
+  const safeIndex = Math.min(activeIndex, maxIndex);
 
   useEffect(() => {
     if (maxIndex <= 0) return;
@@ -37,9 +48,10 @@ export default function Testimonials({
   }, [maxIndex]);
 
   const dotsCount = maxIndex + 1;
+  const stepPercent = isMobile ? 100 : 100 / 3;
 
   return (
-    <section id="testimonials" className="py-10 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="testimonials" className="py-6 md:py-10 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-10">
@@ -57,7 +69,7 @@ export default function Testimonials({
           <div
             className="flex transition-transform duration-500 ease-out -mx-3"
             style={{
-              transform: `translateX(-${activeIndex * (100 / 3)}%)`,
+              transform: `translateX(-${safeIndex * stepPercent}%)`,
             }}
           >
             {items.map((item) => (
@@ -104,7 +116,7 @@ export default function Testimonials({
         {/* Interactive Pagination Dots */}
         <div className="mt-8 flex items-center justify-center gap-2.5">
           {Array.from({ length: dotsCount }).map((_, idx) => {
-            const isActive = idx === activeIndex;
+            const isActive = idx === safeIndex;
             return (
               <button
                 key={idx}

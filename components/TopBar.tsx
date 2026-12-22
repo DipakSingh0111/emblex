@@ -24,15 +24,15 @@ export interface TopBarProps {
 function SocialIcon({ name }: { name: string }) {
   switch (name) {
     case "facebook":
-      return <FaFacebookF className="w-3.5 h-3.5" />;
+      return <FaFacebookF className="w-4 h-4" />;
     case "x":
-      return <FaXTwitter className="w-3.5 h-3.5" />;
+      return <FaXTwitter className="w-4 h-4" />;
     case "linkedin":
-      return <FaLinkedinIn className="w-3.5 h-3.5" />;
+      return <FaLinkedinIn className="w-4 h-4" />;
     case "instagram":
-      return <FaInstagram className="w-3.5 h-3.5" />;
+      return <FaInstagram className="w-4 h-4" />;
     case "youtube":
-      return <FaYoutube className="w-3.5 h-3.5" />;
+      return <FaYoutube className="w-4 h-4" />;
     default:
       return null;
   }
@@ -40,15 +40,15 @@ function SocialIcon({ name }: { name: string }) {
 
 export default function TopBar({ tagline, email, phone, socials }: TopBarProps) {
   return (
-    <div className="sticky top-0 z-50 bg-[#183b2c] text-white/90 text-xs border-b border-[#c4a14a]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between">
-        <div className="flex items-center gap-4 sm:gap-6 overflow-x-auto whitespace-nowrap">
-          <div className="flex items-center gap-1.5">
+    <div className="sticky top-0 z-50 bg-[#183b2c] text-white/90 text-xs sm:text-sm border-b border-[#c4a14a]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-3 sm:gap-6 min-w-0">
+          <div className="flex items-center gap-1.5 min-w-0">
             <FiMapPin className="w-3.5 h-3.5 text-[#dfc06c] shrink-0" />
-            <span>{tagline}</span>
+            <span className="truncate">{tagline}</span>
           </div>
           <span className="text-white/25 hidden sm:inline">|</span>
-          <a href={`mailto:${email}`} className="flex items-center gap-1.5 hover:text-[#dfc06c] transition-colors">
+          <a href={`mailto:${email}`} className="hidden sm:flex items-center gap-1.5 hover:text-[#dfc06c] transition-colors shrink-0">
             <FiMail className="w-3.5 h-3.5 text-[#dfc06c] shrink-0" />
             <span>{email}</span>
           </a>
@@ -59,7 +59,7 @@ export default function TopBar({ tagline, email, phone, socials }: TopBarProps) 
           </a>
         </div>
 
-        <div className="flex items-center gap-3 shrink-0">
+        <div className="flex items-center gap-2.5 sm:gap-3.5 shrink-0">
           <span className="text-white/25 hidden sm:inline mr-1">|</span>
           {socials.map((social) => (
             <a
