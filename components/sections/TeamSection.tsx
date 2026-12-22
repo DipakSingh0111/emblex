@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FaLinkedinIn, FaInstagram, FaFacebookF } from "react-icons/fa6";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface TeamMember {
   id: string;

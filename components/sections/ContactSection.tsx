@@ -9,19 +9,8 @@ import {
   FiArrowRight,
   FiMapPin,
 } from "react-icons/fi";
-import { FadeInUp } from "./MotionPrimitives";
-
-export interface ContactSectionProps {
-  titlePrefix: string;
-  titleHighlight: string;
-  description: string;
-  image: string;
-  services: string[];
-  office: { title: string; address: string };
-  phone: { title: string; lines: string[] };
-  email: { title: string; lines: string[] };
-  mapTitle: string;
-}
+import type { ContactSectionProps } from "../../types/site";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export default function ContactSection({
   titlePrefix,

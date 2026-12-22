@@ -2,7 +2,7 @@ import Image from "next/image";
 import { FaAward, FaPlane, FaBriefcase, FaGraduationCap } from "react-icons/fa6";
 import { LuUsers, LuFileText } from "react-icons/lu";
 import { FiGlobe } from "react-icons/fi";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface TeamDetailProps {
   name: string;

@@ -1,30 +1,15 @@
-import TopBar from "../../components/TopBar";
-import Navbar from "../../components/Navbar";
-import PageBanner from "../../components/PageBanner";
-import OurServices from "../../components/OurServices";
-import CtaBanner from "../../components/CtaBanner";
-import Footer from "../../components/Footer";
-import { FadeInUp } from "../../components/MotionPrimitives";
+import PageBanner from "../../components/layout/PageBanner";
+import OurServices from "../../components/sections/OurServices";
+import CtaBanner from "../../components/sections/CtaBanner";
+import { FadeInUp } from "../../components/ui/MotionPrimitives";
 import siteData from "../../lib/siteData";
 
 export default function ServicesPage() {
   const { topBar, navbar, ourServices, ctaBanner, footer } = siteData;
 
   return (
-    <div className="min-h-screen flex flex-col bg-white">
-      <TopBar
-        tagline={topBar.tagline}
-        email={topBar.email}
-        phone={topBar.phone}
-        socials={topBar.socials}
-      />
-      <Navbar
-        brandName={navbar.brandName}
-        brandSubtitle={navbar.brandSubtitle}
-        links={navbar.links}
-        cta={navbar.cta}
-      />
-      <PageBanner title="Services" breadcrumb="Services" />
+    <>
+                  <PageBanner title="Services" breadcrumb="Services" />
 
       <FadeInUp>
         <OurServices
@@ -47,15 +32,6 @@ export default function ServicesPage() {
         />
       </FadeInUp>
 
-      <Footer
-        brandName={footer.brandName}
-        brandSubtitle={footer.brandSubtitle}
-        description={footer.description}
-        socials={footer.socials}
-        columns={footer.columns}
-        contact={footer.contact}
-        copyright={footer.copyright}
-      />
-    </div>
+          </>
   );
 }

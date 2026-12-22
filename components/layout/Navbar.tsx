@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { FiArrowRight, FiChevronDown, FiMenu, FiX } from "react-icons/fi";
 
-import siteData from "../lib/siteData";
+import siteData from "../../lib/siteData";
 
 export interface NavLinkItem {
   label: string;

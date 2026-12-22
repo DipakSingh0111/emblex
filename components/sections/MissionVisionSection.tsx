@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { LuTarget, LuEye } from "react-icons/lu";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface MissionVisionBlock {
   titlePrefix: string;

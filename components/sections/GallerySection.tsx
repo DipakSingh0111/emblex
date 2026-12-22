@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { FiX, FiChevronLeft, FiChevronRight } from "react-icons/fi";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface GalleryItem {
   id: string;

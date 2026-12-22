@@ -1,17 +1,5 @@
-import { FadeInUp } from "./MotionPrimitives";
-
-export interface PolicyItem {
-  title: string;
-  body: string;
-}
-
-export interface PolicySectionProps {
-  titlePrefix: string;
-  titleHighlight: string;
-  description: string;
-  lastUpdated: string;
-  sections: PolicyItem[];
-}
+import type { PolicySectionProps } from "../../types/site";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export default function PolicySection({
   titlePrefix,

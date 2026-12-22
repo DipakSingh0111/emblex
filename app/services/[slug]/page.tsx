@@ -1,9 +1,6 @@
 import { Suspense } from "react";
-import TopBar from "../../../components/TopBar";
-import Navbar from "../../../components/Navbar";
-import PageBanner from "../../../components/PageBanner";
-import ServiceDetailSection from "../../../components/ServiceDetailSection";
-import Footer from "../../../components/Footer";
+import PageBanner from "../../../components/layout/PageBanner";
+import ServiceDetailSection from "../../../components/sections/ServiceDetailSection";
 import siteData from "../../../lib/siteData";
 
 function toSlug(title: string) {
@@ -46,13 +43,10 @@ export default function ServiceDetailPage({
   const { topBar, navbar, footer } = siteData;
 
   return (
-    <div className="min-h-screen flex flex-col bg-white">
-      <TopBar {...topBar} />
-      <Navbar {...navbar} />
-      <Suspense fallback={<div className="min-h-[400px]" />}>
+    <>
+                  <Suspense fallback={<div className="min-h-[400px]" />}>
         <ServiceDetailContent params={params} />
       </Suspense>
-      <Footer {...footer} />
-    </div>
+          </>
   );
 }

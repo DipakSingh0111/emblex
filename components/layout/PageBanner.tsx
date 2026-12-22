@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FiHome, FiChevronRight } from "react-icons/fi";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface PageBannerProps {
   title: string;

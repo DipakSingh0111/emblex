@@ -1,27 +1,12 @@
-import TopBar from "../../components/TopBar";
-import Navbar from "../../components/Navbar";
-import PageBanner from "../../components/PageBanner";
-import ContactSection from "../../components/ContactSection";
-import Footer from "../../components/Footer";
+import PageBanner from "../../components/layout/PageBanner";
+import ContactSection from "../../components/sections/ContactSection";
 import siteData from "../../lib/siteData";
 
 export default function ContactPage() {
-  const { topBar, navbar, contactPage, footer } = siteData;
+  const { contactPage } = siteData;
 
   return (
-    <div className="min-h-screen flex flex-col bg-white">
-      <TopBar
-        tagline={topBar.tagline}
-        email={topBar.email}
-        phone={topBar.phone}
-        socials={topBar.socials}
-      />
-      <Navbar
-        brandName={navbar.brandName}
-        brandSubtitle={navbar.brandSubtitle}
-        links={navbar.links}
-        cta={navbar.cta}
-      />
+    <>
       <PageBanner
         title={contactPage.bannerTitle}
         breadcrumb={contactPage.bannerBreadcrumb}
@@ -37,15 +22,6 @@ export default function ContactPage() {
         email={contactPage.email}
         mapTitle={contactPage.mapTitle}
       />
-      <Footer
-        brandName={footer.brandName}
-        brandSubtitle={footer.brandSubtitle}
-        description={footer.description}
-        socials={footer.socials}
-        columns={footer.columns}
-        contact={footer.contact}
-        copyright={footer.copyright}
-      />
-    </div>
+    </>
   );
 }

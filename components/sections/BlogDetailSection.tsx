@@ -11,7 +11,7 @@ import {
 import { LuCalendar } from "react-icons/lu";
 import { FiUser, FiFolder, FiArrowRight } from "react-icons/fi";
 import type { BlogItem } from "./LatestBlogs";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface BlogDetailProps {
   blog: BlogItem;

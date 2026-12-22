@@ -16,7 +16,7 @@ import {
   LuGraduationCap,
   LuPlane,
 } from "react-icons/lu";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export default function EnquirySection() {
   return (

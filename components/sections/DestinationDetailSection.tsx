@@ -8,7 +8,7 @@ import {
 } from "react-icons/fa6";
 import { LuUsers } from "react-icons/lu";
 import { FiChevronRight, FiArrowRight } from "react-icons/fi";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface DestinationDetailProps {
   country: string;

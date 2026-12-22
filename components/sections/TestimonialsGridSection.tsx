@@ -1,6 +1,6 @@
 import { FaStar, FaQuoteRight } from "react-icons/fa6";
 import type { TestimonialItem } from "./Testimonials";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface TestimonialsGridSectionProps {
   eyebrow: string;

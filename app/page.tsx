@@ -1,25 +1,20 @@
-import TopBar from "../components/TopBar";
-import Navbar from "../components/Navbar";
-import HeroSection from "../components/HeroSection";
-import ServiceCards from "../components/ServiceCards";
-import AboutSection from "../components/AboutSection";
-import OurServices from "../components/OurServices";
-import OurDestinations from "../components/OurDestinations";
-import WhyChooseUs from "../components/WhyChooseUs";
-import CtaBanner from "../components/CtaBanner";
-import Testimonials from "../components/Testimonials";
-import LatestBlogs from "../components/LatestBlogs";
-import FaqSection from "../components/FaqSection";
-import Footer from "../components/Footer";
-import { FadeInUp } from "../components/MotionPrimitives";
+import HeroSection from "../components/sections/HeroSection";
+import ServiceCards from "../components/sections/ServiceCards";
+import AboutSection from "../components/sections/AboutSection";
+import OurServices from "../components/sections/OurServices";
+import OurDestinations from "../components/sections/OurDestinations";
+import WhyChooseUs from "../components/sections/WhyChooseUs";
+import CtaBanner from "../components/sections/CtaBanner";
+import Testimonials from "../components/sections/Testimonials";
+import LatestBlogs from "../components/sections/LatestBlogs";
+import FaqSection from "../components/sections/FaqSection";
+import { FadeInUp } from "../components/ui/MotionPrimitives";
 import { sectionProps } from "../types/site";
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col bg-white">
-      <TopBar {...sectionProps.topBar} />
-      <Navbar {...sectionProps.navbar} />
-      <HeroSection {...sectionProps.hero} />
+    <>
+                  <HeroSection {...sectionProps.hero} />
       <FadeInUp delay={0.05}>
         <ServiceCards {...sectionProps.serviceCards} />
       </FadeInUp>
@@ -47,7 +42,6 @@ export default function Home() {
       <FadeInUp>
         <FaqSection {...sectionProps.faqs} />
       </FadeInUp>
-      <Footer {...sectionProps.footer} />
-    </div>
+          </>
   );
 }

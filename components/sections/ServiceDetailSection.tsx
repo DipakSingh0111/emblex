@@ -12,7 +12,7 @@ import {
   LuFileText,
 } from "react-icons/lu";
 import { FiEdit, FiArrowRight } from "react-icons/fi";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface ServiceDetailProps {
   title: string;

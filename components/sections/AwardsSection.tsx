@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { FaTrophy } from "react-icons/fa6";
-import { FadeInUp } from "./MotionPrimitives";
+import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface AwardItem {
   id: string;

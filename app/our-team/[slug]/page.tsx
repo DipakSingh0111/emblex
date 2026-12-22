@@ -1,9 +1,6 @@
 import { Suspense } from "react";
-import TopBar from "../../../components/TopBar";
-import Navbar from "../../../components/Navbar";
-import PageBanner from "../../../components/PageBanner";
-import TeamDetailSection from "../../../components/TeamDetailSection";
-import Footer from "../../../components/Footer";
+import PageBanner from "../../../components/layout/PageBanner";
+import TeamDetailSection from "../../../components/sections/TeamDetailSection";
 import siteData from "../../../lib/siteData";
 
 function toSlug(name: string) {
@@ -47,13 +44,10 @@ export default function TeamDetailPage({
   const { topBar, navbar, footer } = siteData;
 
   return (
-    <div className="min-h-screen flex flex-col bg-white">
-      <TopBar {...topBar} />
-      <Navbar {...navbar} />
-      <Suspense fallback={<div className="min-h-[400px]" />}>
+    <>
+                  <Suspense fallback={<div className="min-h-[400px]" />}>
         <TeamDetailContent params={params} />
       </Suspense>
-      <Footer {...footer} />
-    </div>
+          </>
   );
 }

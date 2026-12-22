@@ -1,11 +1,8 @@
-import TopBar from "../../components/TopBar";
-import Navbar from "../../components/Navbar";
-import PageBanner from "../../components/PageBanner";
-import WhyChooseUs from "../../components/WhyChooseUs";
-import CtaBanner from "../../components/CtaBanner";
-import Testimonials from "../../components/Testimonials";
-import Footer from "../../components/Footer";
-import { FadeInUp } from "../../components/MotionPrimitives";
+import PageBanner from "../../components/layout/PageBanner";
+import WhyChooseUs from "../../components/sections/WhyChooseUs";
+import CtaBanner from "../../components/sections/CtaBanner";
+import Testimonials from "../../components/sections/Testimonials";
+import { FadeInUp } from "../../components/ui/MotionPrimitives";
 import siteData from "../../lib/siteData";
 
 export default function WhyChooseUsPage() {
@@ -19,20 +16,8 @@ export default function WhyChooseUsPage() {
   } = siteData;
 
   return (
-    <div className="min-h-screen flex flex-col bg-white">
-      <TopBar
-        tagline={topBar.tagline}
-        email={topBar.email}
-        phone={topBar.phone}
-        socials={topBar.socials}
-      />
-      <Navbar
-        brandName={navbar.brandName}
-        brandSubtitle={navbar.brandSubtitle}
-        links={navbar.links}
-        cta={navbar.cta}
-      />
-      <PageBanner title="Why Choose us" breadcrumb="Why Choose us" />
+    <>
+                  <PageBanner title="Why Choose us" breadcrumb="Why Choose us" />
 
       <FadeInUp>
         <WhyChooseUs
@@ -66,15 +51,6 @@ export default function WhyChooseUsPage() {
         />
       </FadeInUp>
 
-      <Footer
-        brandName={footer.brandName}
-        brandSubtitle={footer.brandSubtitle}
-        description={footer.description}
-        socials={footer.socials}
-        columns={footer.columns}
-        contact={footer.contact}
-        copyright={footer.copyright}
-      />
-    </div>
+          </>
   );
 }
