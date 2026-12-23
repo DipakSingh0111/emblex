@@ -44,13 +44,14 @@ export default function TeamSection({
             {members.map((member) => (
               <div
                 key={member.id}
-                className="group bg-white rounded-xl overflow-hidden border border-[#ece8df] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_10px_28px_rgba(8,59,38,0.08)] transition-all text-center flex flex-col"
+                className="group bg-white rounded-2xl overflow-hidden border border-[#ece8df] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_10px_28px_rgba(8,59,38,0.08)] transition-all text-center flex flex-col"
               >
-                <div className="relative w-full aspect-[3/4] overflow-hidden bg-[#f8f9f8]">
+                <div className="relative w-full h-64 overflow-hidden bg-[#f8f9f8]">
                   <Image
                     src={member.image}
                     alt={member.name}
                     fill
+                    unoptimized
                     className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>

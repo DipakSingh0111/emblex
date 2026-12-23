@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { LuTarget, LuEye } from "react-icons/lu";
+import { LuEye } from "react-icons/lu";
+import { TbTargetArrow } from "react-icons/tb";
 import { FadeInUp } from "../ui/MotionPrimitives";
 
 export interface MissionVisionBlock {
@@ -34,8 +35,8 @@ export default function MissionVisionSection({
               </div>
             </div>
             <div className="lg:col-span-6">
-              <div className="w-14 h-14 rounded-xl bg-[#eef3ef] flex items-center justify-center mb-4">
-                <LuTarget className="w-7 h-7 text-[#083b26]" />
+              <div className="w-16 h-16 rounded-xl bg-[#eef3ef] flex items-center justify-center mb-4">
+                <TbTargetArrow className="w-9 h-9 text-[#083b26]" />
               </div>
               <h2 className="text-3xl font-extrabold text-[#083b26] tracking-tight">
                 {mission.titlePrefix}{" "}
@@ -54,8 +55,8 @@ export default function MissionVisionSection({
         <FadeInUp>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-6 order-2 lg:order-1">
-              <div className="w-14 h-14 rounded-xl bg-[#eef3ef] flex items-center justify-center mb-4">
-                <LuEye className="w-7 h-7 text-[#083b26]" />
+              <div className="w-16 h-16 rounded-xl bg-[#eef3ef] flex items-center justify-center mb-4">
+                <LuEye className="w-9 h-9 text-[#083b26]" />
               </div>
               <h2 className="text-3xl font-extrabold text-[#083b26] tracking-tight">
                 {vision.titlePrefix}{" "}

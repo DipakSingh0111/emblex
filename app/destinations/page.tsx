@@ -15,7 +15,7 @@ export default function DestinationsPage() {
 
   return (
     <>
-                  <PageBanner title="Destinations" breadcrumb="Destinations" />
+      <PageBanner title="Destinations" breadcrumb="Destinations" />
 
       <FadeInUp>
         <OurDestinations
@@ -27,7 +27,6 @@ export default function DestinationsPage() {
           items={allDestinations}
         />
       </FadeInUp>
-
-          </>
+    </>
   );
 }

@@ -46,12 +46,13 @@ export default function TeamDetailSection({
                 className="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 rounded-2xl bg-[#dca124]"
                 aria-hidden="true"
               />
-              <div className="relative z-10 h-[360px] rounded-2xl overflow-hidden shadow-md bg-[#f8f9f8]">
+              <div className="relative z-10 h-[340px] rounded-2xl overflow-hidden shadow-md bg-[#f8f9f8]">
                 <Image
                   src={image}
                   alt={name}
                   fill
-                  className="object-contain p-2"
+                  unoptimized
+                  className="object-cover object-top"
                 />
               </div>
             </div>

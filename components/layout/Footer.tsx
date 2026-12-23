@@ -161,8 +161,19 @@ export default function Footer({
         </div>
 
         {/* Bottom Copyright */}
-        <div className="mt-10 pt-5 border-t border-white/25 text-xs text-white/75">
-          {copyright}
+        <div className="mt-10 pt-5 border-t border-white/25 text-xs text-white/75 flex flex-wrap items-center justify-between gap-2">
+          <span>
+            {copyright} Powered by{" "}
+            <a
+              href="https://lestow.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#f1cf6d] hover:underline font-semibold"
+            >
+              Lestow
+            </a>
+            .
+          </span>
         </div>
       </div>
     </footer>
